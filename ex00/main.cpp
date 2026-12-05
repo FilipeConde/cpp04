@@ -15,20 +15,15 @@ int main(){
   j->makeSound();
   meta->makeSound();
 
-  // Animal a;
-  // Animal b(a);
+  delete(meta);
+  delete(i);
+  delete(j);
 
-  // a.makeSound();
-  // b.makeSound();
 
-  // Cat c;
-  // Dog d;
+  WrongAnimal *tche = new WrongCat();
+  tche->makeSound();
 
-  // c.makeSound();
-  // d.makeSound();
-
-  // WrongCat tche;
-  // tche.makeSound();
+  delete(tche);
 
   return (0);
 }

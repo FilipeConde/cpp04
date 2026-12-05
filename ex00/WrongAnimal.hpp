@@ -5,12 +5,12 @@
 class WrongAnimal {
   
   public:
-  WrongAnimal();
-  WrongAnimal(const WrongAnimal &other);
-  WrongAnimal &operator=(const WrongAnimal &other);
-  virtual ~WrongAnimal();
+    WrongAnimal();
+    WrongAnimal(const WrongAnimal &other);
+    WrongAnimal &operator=(const WrongAnimal &other);
+    virtual ~WrongAnimal();
 
-    void makeSound();
+    void makeSound() const ;
   
   protected:
     std::string _type;

@@ -22,6 +22,6 @@ WrongCat::~WrongCat() {
   std::cout << "WrongCat " << " is destroyed!" << std::endl;
 };
 
-void WrongCat::makeSound() {
+void WrongCat::makeSound() const {
   std::cout << "WrongCat says MAS QUE BARBARIDADE, TCHÊ! VIU ALI OS CUSCO TUDO LAGARTEANDO DEPOIS DO ALMOÇO?" << std::endl;
 }

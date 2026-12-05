@@ -22,6 +22,6 @@ Cat::~Cat() {
   std::cout << "Cat " << " is destroyed!" << std::endl;
 };
 
-void Cat::makeSound() {
+void Cat::makeSound() const {
   std::cout << "Cat says meowth meowth!" << std::endl;
 }

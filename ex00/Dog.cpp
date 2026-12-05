@@ -22,6 +22,6 @@
     std::cout << "Dog " << " is destroyed!" << std::endl;
 };
 
-  void Dog::makeSound() {
+  void Dog::makeSound() const {
     std::cout << "Dog says woof woof!" << std::endl;
   }

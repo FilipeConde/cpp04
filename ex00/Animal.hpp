@@ -10,8 +10,9 @@ class Animal {
   Animal &operator=(const Animal &other);
   virtual ~Animal();
 
-    void makeSound();
-  
+  virtual void makeSound() const;
+  std::string getType() const;
+
   protected:
     std::string _type;
 };

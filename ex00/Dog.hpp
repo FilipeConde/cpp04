@@ -9,11 +9,10 @@ class Dog : public Animal {
     Dog();
     Dog(const Dog &other);
     Dog &operator=(const Dog &other);
-    ~Dog();
+    virtual ~Dog();
 
-    void makeSound();
+    virtual void makeSound() const;
 
 };
-
 
 #endif

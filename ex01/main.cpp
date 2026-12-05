@@ -6,20 +6,24 @@
 
 int main(){
 
-  Animal a;
-  Animal b(a);
+  const Animal* meta = new Animal();
+  const Animal* j = new Dog();
+  const Animal* i = new Cat();
+  std::cout << j->getType() << " " << std::endl;
+  std::cout << i->getType() << " " << std::endl;
+  i->makeSound(); //will output the cat sound!
+  j->makeSound();
+  meta->makeSound();
 
-  a.makeSound();
-  b.makeSound();
+  delete(meta);
+  delete(i);
+  delete(j);
 
-  Cat c;
-  Dog d;
 
-  c.makeSound();
-  d.makeSound();
+  WrongAnimal *tche = new WrongCat();
+  tche->makeSound();
 
-  WrongCat tche;
-  tche.makeSound();
+  delete(tche);
 
   return (0);
 }

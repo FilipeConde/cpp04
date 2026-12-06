@@ -5,6 +5,7 @@ CPP = c++
 SRCS = main.cpp \
 			Animal.cpp \
 			Cat.cpp \
+			Brain.cpp \
 			Dog.cpp
 
 OBJS = $(SRCS:.cpp=.o)

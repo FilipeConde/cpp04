@@ -3,10 +3,8 @@
 Brain::Brain(std::string list[]) {
     int i = 0;
 
-    std::cout << "TEST inner" << list[0] << std::endl;
     while(!list[i].empty()){
         _ideas[i] = list[i];
-        std::cout << "TEST innerst" << _ideas[i] << std::endl;
         i++;
     }
     std::cout << "Brain default constructor called." << std::endl;
@@ -36,4 +34,8 @@ Brain &Brain::operator=(const Brain &other) {
 
 Brain::~Brain() {
     std::cout << "Brain destructor called." << std::endl;
+}
+
+const std::string &Brain::getIdea(int index){
+    return (_ideas[index]);
 }

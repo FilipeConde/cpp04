@@ -11,9 +11,9 @@ class Brain {
         ~Brain();
 
         const std::string &getIdea(int index);
+        
+    private:
         std::string _ideas[100];
-
-    // private:
 };
 
 #endif

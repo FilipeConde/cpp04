@@ -7,13 +7,11 @@
 int main(){
 
   std::string list[10] = {"testea", "testeb"};
-
-  // std::cout << "TEST " << list[1].empty() << std::endl;
   
   Brain *b = new Brain(list);
-  std::cout << "TEST 0: " << b->_ideas[0] << std::endl;
-  std::cout << "TEST 1: " << b->_ideas[1] << std::endl;
-  std::cout << "TEST 2: " << b->_ideas[2] << std::endl;
+  std::cout << "TEST 0: " << b->getIdea(0) << std::endl;
+  std::cout << "TEST 1: " << b->getIdea(1) << std::endl;
+  std::cout << "TEST 2: " << b->getIdea(2) << std::endl;
 
   delete(b);
 

@@ -1,5 +1,9 @@
 #include "Brain.hpp"
 
+Brain::Brain() {
+    std::cout << "Brain default constructor called." << std::endl;
+}
+
 Brain::Brain(std::string list[]) {
     int i = 0;
 
@@ -7,7 +11,7 @@ Brain::Brain(std::string list[]) {
         _ideas[i] = list[i];
         i++;
     }
-    std::cout << "Brain default constructor called." << std::endl;
+    std::cout << "Brain string constructor called." << std::endl;
 }
 
 Brain::Brain(const Brain &other) {

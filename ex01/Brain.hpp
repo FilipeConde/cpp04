@@ -5,6 +5,7 @@
 
 class Brain {
     public:
+        Brain();
         Brain(std::string _ideas[]);
         Brain(const Brain &other);
         Brain &operator=(const Brain &other);

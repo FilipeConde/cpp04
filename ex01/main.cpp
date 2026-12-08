@@ -15,6 +15,9 @@ int main(){
 
   delete(kitty);
 
+  Dog d;
+  Cat c;
+
   // std::cout << b->_ideas[0] << std::endl;
   // const Animal* meta = new Animal();
   // const Animal* j = new Dog();

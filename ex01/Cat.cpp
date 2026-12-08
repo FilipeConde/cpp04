@@ -1,9 +1,15 @@
 #include "Cat.hpp"
 
+Cat::Cat() {
+    _type = "Cat";
+    _brain = NULL;
+    std::cout << "Cat " << " is created with default constructor!" << std::endl;
+  }
+
 Cat::Cat(std::string _ideas[]) {
   _type = "Cat";
   _brain = new Brain(_ideas);
-  std::cout << "Cat " << " is created with default constructor!" << std::endl;
+  std::cout << "Cat " << " is created with string constructor!" << std::endl;
 }
 
 Cat::Cat(const Cat &other) : Animal() {

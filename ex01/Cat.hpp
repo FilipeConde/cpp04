@@ -7,6 +7,7 @@
 class Cat : public Animal {
 
   public:
+    Cat();
     Cat(std::string _ideas[]);
     Cat(const Cat &other);
     Cat &operator=(const Cat &other);

@@ -8,12 +8,12 @@ int main(){
 
   std::string list[10] = {"testea", "testeb"};
   
-  Brain *b = new Brain(list);
-  std::cout << "TEST 0: " << b->getIdea(0) << std::endl;
-  std::cout << "TEST 1: " << b->getIdea(1) << std::endl;
-  std::cout << "TEST 2: " << b->getIdea(2) << std::endl;
+  Cat *kitty = new Cat(list);
+  std::cout << "TEST 0: " << kitty->getBrain()->getIdea(0) << std::endl;
+  std::cout << "TEST 1: " << kitty->getBrain()->getIdea(1) << std::endl;
+  std::cout << "TEST 2: " << kitty->getBrain()->getIdea(2) << std::endl;
 
-  delete(b);
+  delete(kitty);
 
   // std::cout << b->_ideas[0] << std::endl;
   // const Animal* meta = new Animal();

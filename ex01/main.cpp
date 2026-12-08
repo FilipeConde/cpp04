@@ -7,19 +7,15 @@
 int main(){
 
 
-  // TC02 - 
-  // TC03 - 
-  // TC04 - 
-  // TC05 - 
+  std::string listCat[10] = {"Cat idea #00", "Cat idea #01"};
+  std::string listDog[10] = {"Dog idea #00", "Dog idea #01"};
+
 
   // TC01 - Dog and Cat objects Created with Brain;
   std::cout << "\n-----------------\n"
     << "==> TC01 - Dog and Cat objects Created with Brain:"
     << std::endl;
 
-  std::string listCat[10] = {"Cat idea #00", "Cat idea #01"};
-  std::string listDog[10] = {"Dog idea #00", "Dog idea #01"};
-  
   Cat *kitty = new Cat(listCat);
   std::cout << "TEST 0: " << kitty->getBrain()->getIdea(0) << std::endl;
   std::cout << "TEST 1: " << kitty->getBrain()->getIdea(1) << std::endl;
@@ -34,49 +30,53 @@ int main(){
 
   std::cout << "==========================================" << std::endl;
 
-  // TC02 - 
+  // TC02 - Create array of Animals (half Cats and half Dogs);
   std::cout << "\n-----------------\n"
-    << "==> TC02 - test case:"
+    << "==> TC02 - Create array of Animals (half Cats and half Dogs):"
     << std::endl;
   
-  std::cout << "==========================================" << std::endl;
-
-  // TC03 - 
-  std::cout << "\n-----------------\n"
-    << "==> TC03 - test case:"
-    << std::endl;
+  std::cout << "\n## Create array ##" << std::endl;
+  Animal animalsList[4];
   
+  std::cout << "\n## Create objects ##" << std::endl;
+  Animal *dogster = new Dog();
+  Animal *doggy = new Dog();
+  Animal *katty = new Cat();
+  Animal *kitto = new Cat();
+
+  animalsList[0] = *dogster;
+  animalsList[1] = *doggy;
+  animalsList[2] = *katty;
+  animalsList[3] = *kitto;
+
+  std::cout << "\n## Delete objects ##" << std::endl;
+  delete(dogster);
+  delete(doggy);
+  delete(katty);
+  delete(kitto);
+
   std::cout << "==========================================" << std::endl;
 
-   // TC04 - 
+  // TC03 - Deep copy (independent memory addresses);
   std::cout << "\n-----------------\n"
-    << "==> TC04 - test case:"
+    << "==> TC03 - Deep copy (independent memory addresses):"
     << std::endl;
 
+  Animal deepCopy[2];
+  
+  Animal *diggy = new Dog(listDog);
+  Animal *kitkat = new Cat(listCat);
+
+  animalsList[0] = *diggy;
+  animalsList[1] = *kitkat;
+
+  std::cout << "Address dog original: " << &diggy << std::endl;
+  std::cout << "Address dog copy:     " << &deepCopy[0] << std::endl;
+
+  delete(diggy);
+  delete(kitkat);
+
   std::cout << "==========================================" << std::endl;
-
-  // Dog d;
-  // Cat c;
-
-  // std::cout << b->_ideas[0] << std::endl;
-  // const Animal* meta = new Animal();
-  // const Animal* j = new Dog();
-  // const Animal* i = new Cat();
-  // std::cout << j->getType() << " " << std::endl;
-  // std::cout << i->getType() << " " << std::endl;
-  // i->makeSound(); //will output the cat sound!
-  // j->makeSound();
-  // meta->makeSound();
-
-  // delete(meta);
-  // delete(i);
-  // delete(j);
-
-
-  // WrongAnimal *tche = new WrongCat();
-  // tche->makeSound();
-
-  // delete(tche);
 
   return (0);
 }

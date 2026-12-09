@@ -36,7 +36,7 @@ int main(){
     << std::endl;
   
   std::cout << "\n## Create array ##" << std::endl;
-  Animal animalsList[4];
+  Animal *animalsList[4];
   
   std::cout << "\n## Create objects ##" << std::endl;
   Animal *dogster = new Dog();
@@ -44,10 +44,10 @@ int main(){
   Animal *katty = new Cat();
   Animal *kitto = new Cat();
 
-  animalsList[0] = *dogster;
-  animalsList[1] = *doggy;
-  animalsList[2] = *katty;
-  animalsList[3] = *kitto;
+  *animalsList[0] = *dogster;
+  *animalsList[1] = *doggy;
+  *animalsList[2] = *katty;
+  *animalsList[3] = *kitto;
 
   std::cout << "\n## Delete objects ##" << std::endl;
   delete(dogster);
@@ -62,13 +62,13 @@ int main(){
     << "==> TC03 - Deep copy (independent memory addresses):"
     << std::endl;
 
-  Animal deepCopy[2];
+  Animal *deepCopy[2];
   
   Animal *diggy = new Dog(listDog);
   Animal *kitkat = new Cat(listCat);
 
-  animalsList[0] = *diggy;
-  animalsList[1] = *kitkat;
+  *deepCopy[0] = *diggy;
+  *deepCopy[1] = *kitkat;
 
   std::cout << "Address dog original: " << &diggy << std::endl;
   std::cout << "Address dog copy:     " << &deepCopy[0] << std::endl;
@@ -77,6 +77,15 @@ int main(){
   delete(kitkat);
 
   std::cout << "==========================================" << std::endl;
+
+  // TC04 - Compiler blocks a direct Animal object;
+  // std::cout << "\n-----------------\n"
+  //   << "==> TC04 - Compiler blocks a direct Animal object:"
+  //   << std::endl;
+
+  // Animal forbiden;
+
+  // std::cout << "==========================================" << std::endl;
 
   return (0);
 }

@@ -67,8 +67,8 @@ int main(){
   Animal *diggy = new Dog(listDog);
   Animal *kitkat = new Cat(listCat);
 
-  animalsList[0] = *diggy;
-  animalsList[1] = *kitkat;
+  deepCopy[0] = *diggy;
+  deepCopy[1] = *kitkat;
 
   std::cout << "Address dog original: " << &diggy << std::endl;
   std::cout << "Address dog copy:     " << &deepCopy[0] << std::endl;
